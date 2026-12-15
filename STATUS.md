@@ -68,6 +68,15 @@ writeSync per row 1286 ms. Output semua varian identik (sha256 sama).
 ## Bundle
 
 - Bundle: ~/workspace/makefun/entries/u-bryanphan-fastest-nested-json-flattener-to-dotted-edb791ce-bundle.tar.gz
-- Kit check: (diisi setelah bundle)
+  (159.804 byte, sha256 eabe797ce44de944329ff8c232f520b9059d1109e79be15392f2f78ab169f193;
+  2 sesi: builder 76500463 + koordinator e6c442cc, system prompt uploaded,
+  --prompt-origin other --prompt-via "Muse app chat (scheduled bounty-watch
+  run)" + prompt-file; --parent-session koordinator ditolak kit karena sesi
+  koordinator sendiri adalah evidence)
+- Kit check (kit segar, commit 637a11f): 16 passed, 1 failed, 5 skipped,
+  5 checked at submission. Satu-satunya FAIL thinking_priced (0 usage rows —
+  biasa untuk worker; agen utama re-bundle --muse-usage sebelum submit).
+  thinking_reproduces 97,7% (132/135), thinking_revised PASS (2 pesan
+  write/edit), transcripts_run_record PASS.
 
 SIAP SUBMIT — menunggu agen utama
